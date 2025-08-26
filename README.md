@@ -1,3 +1,7 @@
+Piano plot (Personal project)
+
+ ![alt text](piano-plot.png)
+
 This is an experimental MIDI visualiser written using the Pygame and Mido libraries.
 
 The display consists of several windows, for displaying note velocities and durations, and a piano roll. 
